@@ -1,0 +1,2 @@
+# Gli script bash devono avere sempre fine riga LF (anche su Windows)
+*.sh text eol=lf
